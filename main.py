@@ -27,7 +27,7 @@ class Chat(db.Model):
 with app.app_context():
     db.create_all()
 
-client = Groq(api_key="YOUR_GROQ_API_KEY_HERE")
+client = Groq(api_key="GROQ_API_KEY")
 
 SYSTEM_PROMPT = """You are ARIA, an expert AI assistant specializing in RC planes and helicopters.
 You help users with building, designing, troubleshooting, parts selection, tuning, and flying tips.
