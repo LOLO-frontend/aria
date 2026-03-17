@@ -1,0 +1,6 @@
+flask
+flask-sqlalchemy
+groq
+werkzeug
+python-dotenv
+gunicorn
